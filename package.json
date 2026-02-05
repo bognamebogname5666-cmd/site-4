@@ -1,0 +1,11 @@
+{
+  "name": "awe-website",
+  "version": "1.0.0",
+  "description": "Alpha Wash Equipment - Professional car wash equipment",
+  "scripts": {
+    "build": "echo 'No build step required' && exit 0"
+  },
+  "keywords": ["car-wash", "equipment", "awe"],
+  "author": "Alpha Wash Equipment",
+  "license": "MIT"
+}
